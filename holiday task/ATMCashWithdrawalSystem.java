@@ -1,7 +1,8 @@
 import java.util.Scanner;
 
-public class ATMCashWithdrawalSystem { public static void main(String[] args) { Scanner sc
-= new Scanner(System.in);
+public class ATMCashWithdrawalSystem {
+        public static void main(String[] args) { 
+                Scanner sc= new Scanner(System.in);
 
         int balance = sc.nextInt();
         int withdrawal = sc.nextInt();
