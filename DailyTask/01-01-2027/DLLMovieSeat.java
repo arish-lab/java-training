@@ -8,6 +8,8 @@ class Node {
 
     Node(int seat) {
         this.seat = seat;
+        this.prev = null;
+        this.next = null;
     }
 }
 
