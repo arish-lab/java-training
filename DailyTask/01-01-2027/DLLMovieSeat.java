@@ -15,7 +15,7 @@ class Node {
 
 class Booking {
     Node head = null;
-    Node current = null;
+    Node tail  = null;
 
     void addSeat(int seat) {
         Node temp = head;
@@ -32,7 +32,7 @@ class Booking {
 
         if (head == null) {
             head = newNode;
-            current = newNode;
+            tail  = newNode;
         } else {
             temp = head;
             while (temp.next != null) {
@@ -46,24 +46,24 @@ class Booking {
     }
 
     void nextSeat() {
-        if (current == null) {
+        if (tail  == null) {
             System.out.println("No seats available");
-        } else if (current.next == null) {
+        } else if (tail .next == null) {
             System.out.println("No next seat");
         } else {
-            current = current.next;
-            System.out.println("Current seat: " + current.seat);
+            tail  = tail .next;
+            System.out.println("tail  seat: " + tail .seat);
         }
     }
 
     void previousSeat() {
-        if (current == null) {
+        if (tail  == null) {
             System.out.println("No seats available");
-        } else if (current.prev == null) {
+        } else if (tail .prev == null) {
             System.out.println("No previous seat");
         } else {
-            current = current.prev;
-            System.out.println("Current seat: " + current.seat);
+            tail  = tail .prev;
+            System.out.println("tail  seat: " + tail .seat);
         }
     }
 
@@ -89,11 +89,11 @@ class Booking {
             temp.next.prev = temp.prev;
         }
 
-        if (current == temp) {
+        if (tail  == temp) {
             if (temp.next != null) {
-                current = temp.next;
+                tail  = temp.next;
             } else {
-                current = temp.prev;
+                tail  = temp.prev;
             }
         }
 
